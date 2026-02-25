@@ -1,4 +1,5 @@
 # etch
+![GitHub License](https://img.shields.io/github/license/100121108/etch)
 
 Burn invisible watermarks into images using DCT-domain embedding. Survives JPEG compression.
 
